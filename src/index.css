@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  background: #11100d;
+}
+html, body { margin: 0; background: #11100d; }
